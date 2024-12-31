@@ -20,3 +20,7 @@
 7. params
 8. types
 9. utils
+
+## E2E tests with Bundler-spec-tests
+
+- How to run spec tests
