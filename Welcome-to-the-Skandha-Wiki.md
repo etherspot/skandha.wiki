@@ -4,6 +4,11 @@
 
 ## Configuration
 
+## Versions
+
+1. Skandha 1.x.x - supports EntryPoint v6
+2. Skandha 2.x.x - supports EntryPoint v7
+
 ## Modes
 
 1. Standalone - bundler that is not connected to a shared mempool and only accepts userops via RPC
