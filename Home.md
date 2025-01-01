@@ -2,7 +2,7 @@
 
 ## [CLI](CLI)
 
-## Configuration
+## [Configuration](Configuration)
 
 ## Versions
 
