@@ -1,8 +1,8 @@
 # Welcome to the Skandha wiki!
 
-## CLI
+## [CLI](CLI)
 
-## Configuration
+## [Configuration](Configuration)
 
 ## Versions
 
